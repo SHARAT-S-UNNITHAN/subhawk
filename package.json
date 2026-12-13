@@ -3,6 +3,16 @@
   "version": "1.0.0",
   "private": true,
   "description": "Fast subdomain takeover scanner with a permission-first workflow.",
+  "license": "MIT",
+  "author": "Sharat S Unnithan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SHARAT-S-UNNITHAN/subhawk.git"
+  },
+  "homepage": "https://github.com/SHARAT-S-UNNITHAN/subhawk#readme",
+  "bugs": {
+    "url": "https://github.com/SHARAT-S-UNNITHAN/subhawk/issues"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
